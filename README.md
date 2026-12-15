@@ -1,2 +1,2 @@
 # lab-git
-Laboratorio 3 de la asignatura CNIAR Máster de Bioinformática
+Laboratorio 3 de la asignatura HPC-Bio Máster de Bioinformática
